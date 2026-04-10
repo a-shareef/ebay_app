@@ -1,0 +1,5 @@
+{
+  "name": "ImageVault",
+  "description": "A secure and intuitive image management dashboard where users can upload, preview, and organize their image collections.",
+  "requestFramePermissions": []
+}
